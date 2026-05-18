@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Grid</title>
+    <style>
+        .container{
+            display: grid;
+        }
+        .grid{
+          display: grid;  
+          grid-template-columns: 200px 200px;
+          grid-template-rows: 100px 100px;
+        }
+        .layout{
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+        }
+        .div1{
+            background-color: blue;
+            padding: 10px;
+            border-radius: 30px;
+        }
+        .div2{
+            background-color: brown;
+            padding: 10px;
+            border-radius: 90px;
+        }
+        .container{
+            display: grid;
+            grid-template-areas;
+            "header header"
+            "main sidebar"
+            "footer footer"
+
+        }
+        header{
+         grid-area:header ;
+        }
+        main{
+            grid-area: main;
+        }
+        aside{
+            grid-area: sidebar;
+        }
+        footer{
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+    <!-- grid  -->
+    <div class="container">
+        <div>One</div>
+        <div>Two</div>
+        <div>Three</div>
+    </div>
+    <!-- rows and column  -->
+     <div class="grid">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+     </div>
+     <!-- (fr) this means fraction and it divide the space into two equal parts and we can use it to create  -->
+     <div class="layout">
+      <div class="div1">1</div>
+      <div class="div2">2</div>
+     </div>
+     <!-- grid areas  -->
+      <header>Header</header>
+      <main>Main</main>
+      <aside>Sidebar</aside>
+      <footer>Footer</footer>
+
+</body>
+</html>

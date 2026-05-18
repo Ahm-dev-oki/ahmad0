@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html flex</title>
+    <style>
+        .box{
+            display: flex;
+            justify-content: space-between ;
+        }
+        .wrapper{
+            display: flex;
+            height: 200px;
+            align-items: center;
+        }
+        .contain{
+            display: flex;
+            flex-direction: column;
+        }
+        .gallery{
+            display: flex;
+            gap: 20px;
+        }
+        .combine{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 20px;
+            background-color: grey;
+            height: 200px;
+        }
+        .card{
+            background: white;
+            padding: 20px;
+            border-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- flex  -->
+     <div class="container">
+
+     </div>
+     <!-- justify-content  -->
+     <div class="box">
+     <div>1</div>
+     <div>2</div>
+     <div>3</div>
+     </div>
+      <!-- align-items vertical alignment  -->
+       <div class="wrapper">
+         <div>Box 1</div>
+         <div>Box 2</div>
+       </div>
+       <!-- flex direction  -->
+        <div class="contain">
+            <div>A</div>
+            <div>B</div>
+            <div>C</div>
+        </div>
+        <!-- flex gap  -->
+         <div class="gallery">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+         </div>
+         <!-- combine all the flex properties in one container  -->
+          <div class="combine">
+            <div class="card">card 1</div>
+            <div class="card">card 2</div>
+            <div class="card">card 3</div>
+            <div class="card">card 4</div>
+            <div class="card">card 5</div>
+          </div>
+</body>
+</html>

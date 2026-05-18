@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        button{
+            background-color: lightgreen;
+            transition: 2s;
+            padding: 4px;
+        }
+        button:hover{background-color: blue; color: white;
+        border-radius: 30px;}
+        .box{
+            background-color: rgb(255, 0, 21);
+            height: 100px;
+            width: 100px;
+        }
+        .box:hover{background-color: brown;
+            transform: scale(1.2);
+        }
+        .circle{
+            border-radius: 360px;
+            background-color: blue;
+            height: 100px;
+            width: 100px;
+            animation: move 3s infinite;
+        }
+        @keyframes move{
+            from{transform: translateX(0px);}
+            to{transform: translateX(200px) 
+        }
+    }
+    .card{
+        width: 200px;
+        padding: 20px;
+        border: 1px solid white;
+        transition: 0.5s;
+        background-color: lightyellow;
+    }
+
+    </style>
+</head>
+<body>
+  <button>Click Me</button>  
+  <div class="box"></div>
+  <div class="circle"></div>
+  <div class="card"></div>
+    
+</body>
+</html>
